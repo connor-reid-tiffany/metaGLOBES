@@ -1,0 +1,24 @@
+Package: metaGLOBES
+Type: Package
+Title: metagenomic landscape of baby enteric systems
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Connor", "Tiffany",
+      email = "tiffanyc1@chop.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: metaGLOBES is a global archive of open source, infant gut metagenomic data.
+    The data include community composition, functional capacity, dietary intake, metagenome scale metabolic models,
+    and relevant metadata fields such as age, healthcare access and quality, feeding type, and delivery mode.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 3.5)
+Config/roxygen2/version: 8.1.0
+Imports: 
+    httr,
+    readr,
+    zen4R
