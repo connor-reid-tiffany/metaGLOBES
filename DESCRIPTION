@@ -22,3 +22,5 @@ Imports:
     httr,
     readr,
     zen4R
+URL: https://github.com/connor-reid-tiffany/metaGLOBES
+BugReports: https://github.com/connor-reid-tiffany/metaGLOBES/issues
